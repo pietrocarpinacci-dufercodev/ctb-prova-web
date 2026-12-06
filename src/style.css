@@ -38,6 +38,30 @@ li.done span {
   color: #6b7383;
 }
 
+/* inline-block keeps the done line-through off the badge; the double class beats `li.done span`. */
+.priority {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.8rem;
+}
+
+.priority.priority-low {
+  background: #dbe4f0;
+  color: #1d3a5f;
+}
+
+.priority.priority-medium {
+  background: #fde7b0;
+  color: #5c3d00;
+}
+
+.priority.priority-high {
+  background: #fbd5d1;
+  color: #8a1c12;
+}
+
 #error {
   color: #b42318;
 }

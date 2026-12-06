@@ -2,6 +2,10 @@
 
 export const API_BASE = globalThis.CTB_API_BASE ?? "http://localhost:5000";
 
+// Values match the API contract; labels are what the page shows.
+export const PRIORITY_LABELS = { low: "bassa", medium: "media", high: "alta" };
+export const DEFAULT_PRIORITY = "medium";
+
 export function normalizeTitle(title) {
   return (title ?? "").trim();
 }
@@ -23,7 +27,7 @@ export async function fetchTodos(fetchImpl = fetch) {
   return response.json();
 }
 
-export async function addTodo(title, fetchImpl = fetch) {
+export async function addTodo(title, priority = DEFAULT_PRIORITY, fetchImpl = fetch) {
   const clean = normalizeTitle(title);
   if (!clean) {
     throw new Error("Il titolo è obbligatorio.");
@@ -31,7 +35,7 @@ export async function addTodo(title, fetchImpl = fetch) {
   const response = await fetchImpl(`${API_BASE}/api/todos`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ title: clean }),
+    body: JSON.stringify({ title: clean, priority }),
   });
   if (!response.ok) {
     throw new Error(`errore ${response.status}`);
