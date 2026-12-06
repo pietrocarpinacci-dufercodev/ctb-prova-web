@@ -41,3 +41,25 @@ li.done span {
 #error {
   color: #b42318;
 }
+
+.priority {
+  margin: 0 0.5rem 0 auto;
+  padding: 0 0.5rem;
+  border-radius: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.priority-low {
+  background: #e3f1ea;
+  color: #2f6b4f;
+}
+
+.priority-medium {
+  background: #fdf0d5;
+  color: #7a4b00;
+}
+
+.priority-high {
+  background: #fde4e1;
+  color: #a3190f;
+}
