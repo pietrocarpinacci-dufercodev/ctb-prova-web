@@ -28,14 +28,41 @@ ul {
 
 li {
   display: flex;
-  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
   padding: 0.5rem 0;
   border-bottom: 1px solid #dde1e7;
 }
 
-li.done span {
+li span:first-child {
+  flex: 1;
+}
+
+li.done span:first-child {
   text-decoration: line-through;
   color: #6b7383;
+}
+
+/* Text always sits next to the colour (D7); each pair meets WCAG AA (>= 4.5:1). */
+.priority {
+  padding: 0.1rem 0.5rem;
+  border-radius: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.priority-bassa {
+  background: #067647;
+  color: #ffffff;
+}
+
+.priority-media {
+  background: #fdb022;
+  color: #1d2330;
+}
+
+.priority-alta {
+  background: #b42318;
+  color: #ffffff;
 }
 
 #error {
