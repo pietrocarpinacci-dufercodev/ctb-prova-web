@@ -41,3 +41,28 @@ li.done span {
 #error {
   color: #b42318;
 }
+
+li span.priority {
+  margin-left: auto;
+  margin-right: 0.5rem;
+  padding: 0 0.5rem;
+  border-radius: 0.75rem;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+/* Dark text on light backgrounds: contrast above 4.5:1. */
+.priority.priority-low {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.priority.priority-medium {
+  background: #fef3c7;
+  color: #78350f;
+}
+
+.priority.priority-high {
+  background: #fee2e2;
+  color: #7f1d1d;
+}
