@@ -38,6 +38,27 @@ li.done span {
   color: #6b7383;
 }
 
+.priority {
+  padding: 0 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  color: #ffffff;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.priority-bassa {
+  background: #2e7d32;
+}
+
+.priority-media {
+  background: #8a5a00;
+}
+
+.priority-alta {
+  background: #b42318;
+}
+
 #error {
   color: #b42318;
 }
