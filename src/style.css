@@ -33,11 +33,36 @@ li {
   border-bottom: 1px solid #dde1e7;
 }
 
-li.done span {
+li.done span:not(.priority) {
   text-decoration: line-through;
   color: #6b7383;
 }
 
 #error {
   color: #b42318;
+}
+
+form label {
+  align-self: center;
+}
+
+.priority {
+  margin-left: auto;
+  margin-right: 0.5rem;
+  padding: 0 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+.priority-low {
+  background: #1d6b3a;
+}
+
+.priority-medium {
+  background: #8a4b00;
+}
+
+.priority-high {
+  background: #b42318;
 }
