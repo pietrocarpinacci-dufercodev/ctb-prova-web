@@ -33,11 +33,35 @@ li {
   border-bottom: 1px solid #dde1e7;
 }
 
-li.done span {
+li.done span:not(.priority) {
   text-decoration: line-through;
   color: #6b7383;
 }
 
 #error {
+  color: #b42318;
+}
+
+form label {
+  align-self: center;
+}
+
+/* Text colors on #f6f7f9 keep at least 4.5:1 contrast (WCAG AA). */
+.priority {
+  margin-left: auto;
+  margin-right: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.priority-bassa {
+  color: #1e6b34;
+}
+
+.priority-media {
+  color: #8a5300;
+}
+
+.priority-alta {
   color: #b42318;
 }
